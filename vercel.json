@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/hanh-nguyen-layla-portfolio.html" }
+  ]
+}
